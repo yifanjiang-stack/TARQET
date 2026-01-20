@@ -1,0 +1,16 @@
+Package: tarqet
+Type: Package
+Title: Transfer- and Alignment-Refined Quantile Estimation Tools
+Version: 0.0.1
+Authors@R: c(
+    person("Yifan", "Jiang", email = "yifanjiang767@gmail.com",
+           role = c("aut","cre"))
+  )
+Description: Estimation and inference utilities for transfer- and alignment-based quantile regression, including quantile matching, pooled initialization, penalized correction, and fast one-step inference routines.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Depends: R (>= 4.1.0)
+Imports: stats, quantreg, rqPen
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3

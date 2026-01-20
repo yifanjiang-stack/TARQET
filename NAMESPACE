@@ -1,0 +1,12 @@
+
+importFrom(stats, coef, dnorm, qnorm, quantile, sd)
+importFrom(quantreg, rq)
+export(quantile_match_step)
+export(beta_diff_metrics)
+export(atrans_qr_pooled_multi_fast)
+export(atrans_qr_correction_lasso_with_offset)
+export(atrans_qr_multi_fast)
+export(atrans_inference_fast)
+export(fit_target_only)
+export(target_only_inference_rq)
+export(get_slope_CI)
