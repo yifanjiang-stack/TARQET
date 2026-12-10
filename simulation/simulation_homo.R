@@ -345,7 +345,7 @@ for(err in c("normal", "uniform", "laplace")){
     reps = 500,
     beta_T = beta_T,
     nT = 2000, nS = 6000, M = 3, p = 20, tau0 = 0.1,
-    match_intercept = TRUE,   # tau* = tau0
+    match_intercept = TRUE,   # map the target error quantile through each supplied source CDF
     domain_weights = NULL,
     err = err
   )
@@ -367,7 +367,7 @@ for(err in c("normal", "uniform", "laplace")){
       reps = 500,
       beta_T = beta_T,
       nT = 2000, nS = 6000, M = M, p = 20, tau0 = 0.1,
-      match_intercept = TRUE,   # tau* = tau0
+      match_intercept = TRUE,   # map the target error quantile through each supplied source CDF
       domain_weights = NULL,
       err = err
     )

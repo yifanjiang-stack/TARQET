@@ -458,6 +458,7 @@ simulate_hetero_misalignment <- function(
   out
 }
 
+# Final design: 500 replications per setting. The displayed table retains the earlier 100-replication results.
 res_homog<-NULL
 for(err in c("normal", "uniform", "laplace")){
 res <- simulate_homogeneous_beta_shift(

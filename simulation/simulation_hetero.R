@@ -72,7 +72,7 @@ simulate_hetero_misalignment <- function(
       tau_base      <- H$alignment$tau_star_match
       tau_mis       <- mean(abs(taustars_true - tau_base))  # x-axis
       
-      beta_true <- H$target$beta_true_at_tau0  # true target slope at tau0
+      beta_true <- H$target$beta_true_at_tau0  # reference intercept and slopes at tau0
       
       ## Train/test split
       n   <- nrow(Xt)
